@@ -5,7 +5,7 @@ self.addEventListener('install', (e) => e.waitUntil((async () => {
   const page = await fetch('./', { cache: 'reload' })
   const files = [...(await page.clone().text()).matchAll(/(?:src|href)="(\.\/[^"]+)"/g)].map((m) => m[1])
   await cache.put('./', page)
-  await Promise.all(['./library.json', './photos.json', './img/dabba-small.webp'].map((f) => cache.add(f).catch(() => {})))
+  await Promise.all(['./library.json', './photos.json', './products.json', './img/dabba-small.webp'].map((f) => cache.add(f).catch(() => {})))
   await cache.addAll(files)
   for (const css of files.filter((f) => f.endsWith('.css'))) {
     const text = await (await cache.match(css)).text()
