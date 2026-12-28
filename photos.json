@@ -27,6 +27,13 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Wheat_Flour_Theplaa_&_Potato_Sabzi.jpg"
  },
+ "kela-puri": {
+  "file": "./photos/kela-puri.webp",
+  "by": "Prajna Prabhu",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mangaluru_Buns.jpg"
+ },
  "khaman-dhokla": {
   "file": "./photos/khaman-dhokla.webp",
   "by": "1989bhaveshv",
@@ -69,6 +76,13 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Thai_red_curry_(49692016398).jpg"
  },
+ "vegetable-chow-mein": {
+  "file": "./photos/vegetable-chow-mein.webp",
+  "by": "Alvaro Munoz",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Enjoy_A_Delicious_Chow_Mein_(63231929).jpeg"
+ },
  "pizza-margherita": {
   "file": "./photos/pizza-margherita.webp",
   "by": "mroach",
@@ -90,12 +104,26 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
  },
+ "falafel-pita": {
+  "file": "./photos/falafel-pita.webp",
+  "by": "Israel_photo_gallery",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Falafel_in_a_pita.jpg"
+ },
  "tiramisu": {
   "file": "./photos/tiramisu.webp",
   "by": "Js11323",
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_Tiramisu_with_mints.jpg"
+ },
+ "creme-brulee": {
+  "file": "./photos/creme-brulee.webp",
+  "by": "Ruth Hartnup",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Creme_brulee_at_Long_Beach_Lodge_(15429487856).jpg"
  },
  "pavlova": {
   "file": "./photos/pavlova.webp",
@@ -111,6 +139,13 @@
   "licenceUrl": "",
   "page": "https://commons.wikimedia.org/wiki/File:Trifle.jpg"
  },
+ "shortbread": {
+  "file": "./photos/shortbread.webp",
+  "by": "Stephanie Clifford",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Cinnamon_and_Sugar_Shortbread_(25950535130).jpg"
+ },
  "blueberry-muffins": {
   "file": "./photos/blueberry-muffins.webp",
   "by": "SKopp",
@@ -125,12 +160,26 @@
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Shepherds_pie_(8564982476).jpg"
  },
+ "lentil-bobotie": {
+  "file": "./photos/lentil-bobotie.webp",
+  "by": "Bli",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bobootie_1.JPG"
+ },
  "soya-chilli": {
   "file": "./photos/soya-chilli.webp",
   "by": "Thriving Vegetarian",
   "licence": "CC BY 2.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Spicy_Veggie_Chili.jpg"
+ },
+ "vagaar": {
+  "file": "./photos/vagaar.webp",
+  "by": "Badagnani",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Chaunkphoto.jpg"
  },
  "gujarati-kadhi": {
   "file": "./photos/gujarati-kadhi.webp",
@@ -139,12 +188,26 @@
   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Gujarati_Kadhi.jpg"
  },
+ "gujarati-dal": {
+  "file": "./photos/gujarati-dal.webp",
+  "by": "Miansari66",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Gujarati_Dal..JPG"
+ },
  "rotli": {
   "file": "./photos/rotli.webp",
   "by": "Zeel Patel",
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Roti_-_Perfect_Gujarati_Fulka_Roti.JPG"
+ },
+ "kothmir-chutney": {
+  "file": "./photos/kothmir-chutney.webp",
+  "by": "Rameshng",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_chutney_from_Paradise_restaurant_Hyderabad_3985.JPG"
  },
  "chaas": {
   "file": "./photos/chaas.webp",
@@ -159,6 +222,13 @@
   "licence": "CC BY 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Garammasalaphoto.jpg"
+ },
+ "jeera-rice": {
+  "file": "./photos/jeera-rice.webp",
+  "by": "Sonia Goyal",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG"
  },
  "cucumber-raita": {
   "file": "./photos/cucumber-raita.webp",
@@ -181,6 +251,13 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Refried_Black_Beans_(4646266085).jpg"
  },
+ "flour-tortillas": {
+  "file": "./photos/flour-tortillas.webp",
+  "by": "Vigilantcosmicpenguin",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Medium_and_large_flour_tortillas.jpg"
+ },
  "mealie-bean-salad": {
   "file": "./photos/mealie-bean-salad.webp",
   "by": "Daderot",
@@ -188,12 +265,40 @@
   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Bean_and_corn_salad,_with_peppers_etc._-_San_Francisco.jpg"
  },
+ "fresh-pasta": {
+  "file": "./photos/fresh-pasta.webp",
+  "by": "Roger469",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Orecchiette.vassoio.jpg"
+ },
+ "basil-pesto": {
+  "file": "./photos/basil-pesto.webp",
+  "by": "Ɱ",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:BasilPesto.JPG"
+ },
  "caprese-salad": {
   "file": "./photos/caprese-salad.webp",
   "by": "daryl_mitchell",
   "licence": "CC BY-SA 2.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Caprese_Salad_(15462743791).jpg"
+ },
+ "pita-bread": {
+  "file": "./photos/pita-bread.webp",
+  "by": "Ajale",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Arabic_Bread_Pita.jpg"
+ },
+ "tzatziki": {
+  "file": "./photos/tzatziki.webp",
+  "by": "Klearchos Kapoutsis",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Tzatziki_(4824624030).jpg"
  },
  "greek-salad": {
   "file": "./photos/greek-salad.webp",
@@ -208,6 +313,13 @@
   "licence": "CC0 1.0",
   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Fattoush_1.JPG"
+ },
+ "kimchi": {
+  "file": "./photos/kimchi.webp",
+  "by": "T.Tseng",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Kimchi_(25691001490).jpg"
  },
  "three-bean-salad": {
   "file": "./photos/three-bean-salad.webp",
