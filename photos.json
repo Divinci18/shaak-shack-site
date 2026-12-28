@@ -1,1 +1,79 @@
-{}
+{
+ "ringan-bateta-nu-shaak": {
+  "file": "./photos/ringan-bateta-nu-shaak.webp",
+  "by": "Celestial Pari",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Aloo_aur_Baingan_ki_sabzi.jpg"
+ },
+ "ringan-no-oro": {
+  "file": "./photos/ringan-no-oro.webp",
+  "by": "rovingI",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Spicy_Baked_Aubergine_(Baingan_Bharta)_(753279896).jpg"
+ },
+ "methi-thepla": {
+  "file": "./photos/methi-thepla.webp",
+  "by": "Asastikar",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Wheat_Flour_Theplaa_&_Potato_Sabzi.jpg"
+ },
+ "khaman-dhokla": {
+  "file": "./photos/khaman-dhokla.webp",
+  "by": "1989bhaveshv",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Dhokla_Khaman.JPG"
+ },
+ "undhiyu": {
+  "file": "./photos/undhiyu.webp",
+  "by": "Jatan1992",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Undhiyu.jpg"
+ },
+ "handvo": {
+  "file": "./photos/handvo.webp",
+  "by": "Dkgohil",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Handavo2.jpg"
+ },
+ "veggie-nachos": {
+  "file": "./photos/veggie-nachos.webp",
+  "by": "Mack Male from Edmonton, AB, Canada",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Nachos_(2897108459).jpg"
+ },
+ "black-bean-quesadillas": {
+  "file": "./photos/black-bean-quesadillas.webp",
+  "by": "Paul Goyette",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Cut-up_quesadilla.jpg"
+ },
+ "thai-red-curry": {
+  "file": "./photos/thai-red-curry.webp",
+  "by": "spurekar",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Thai_red_curry_(49692016398).jpg"
+ },
+ "pizza-margherita": {
+  "file": "./photos/pizza-margherita.webp",
+  "by": "mroach from Malmö, Sweden",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Margherita_pizza_(5209912131).jpg"
+ },
+ "meze-platter": {
+  "file": "./photos/meze-platter.webp",
+  "by": "Shreya13jain",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+ }
+}
