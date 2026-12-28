@@ -18,7 +18,9 @@ self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((ks) => 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url)
   if (e.request.method !== 'GET' || url.origin !== location.origin) return
-  const keep = (res) => { if (res.ok) { const copy = res.clone(); e.waitUntil(caches.open(CACHE).then((c) => c.put(e.request, copy))) } return res }
+  // Something shared to the app from another one arrives in the address. It stays on the phone: only the plain page is asked for.
+  const ask = e.request.mode === 'navigate' && ['url', 'text', 'title'].some((k) => url.searchParams.has(k)) ? new Request('./') : e.request
+  const keep = (res) => { if (res.ok) { const copy = res.clone(); e.waitUntil(caches.open(CACHE).then((c) => c.put(ask, copy))) } return res }
   const fixed = /\/(assets|ocr)\//.test(url.pathname)
-  e.respondWith(fixed ? caches.match(e.request).then((hit) => hit || fetch(e.request).then(keep)) : fetch(e.request).then(keep).catch(() => caches.match(e.request).then((hit) => hit || caches.match('./'))))
+  e.respondWith(fixed ? caches.match(e.request).then((hit) => hit || fetch(e.request).then(keep)) : fetch(ask).then(keep).catch(() => caches.match(e.request).then((hit) => hit || caches.match('./'))))
 })
