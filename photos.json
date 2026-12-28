@@ -13,6 +13,13 @@
   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Spicy_Baked_Aubergine_(Baingan_Bharta)_(753279896).jpg"
  },
+ "fansi-nu-shaak": {
+  "file": "./photos/fansi-nu-shaak.webp",
+  "by": "J Doll",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Bean_Stir_Fry_(140491597).jpeg"
+ },
  "methi-thepla": {
   "file": "./photos/methi-thepla.webp",
   "by": "Asastikar",
@@ -43,7 +50,7 @@
  },
  "veggie-nachos": {
   "file": "./photos/veggie-nachos.webp",
-  "by": "Mack Male from Edmonton, AB, Canada",
+  "by": "Mack Male",
   "licence": "CC BY-SA 2.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Nachos_(2897108459).jpg"
@@ -64,10 +71,17 @@
  },
  "pizza-margherita": {
   "file": "./photos/pizza-margherita.webp",
-  "by": "mroach from Malmö, Sweden",
+  "by": "mroach",
   "licence": "CC BY-SA 2.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Margherita_pizza_(5209912131).jpg"
+ },
+ "melanzane-parmigiana": {
+  "file": "./photos/melanzane-parmigiana.webp",
+  "by": "Joy",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Melanzane_alla_parmigiana_finished.jpg"
  },
  "meze-platter": {
   "file": "./photos/meze-platter.webp",
@@ -75,5 +89,138 @@
   "licence": "CC BY-SA 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "page": "https://commons.wikimedia.org/wiki/File:Mezze_platter.jpg"
+ },
+ "tiramisu": {
+  "file": "./photos/tiramisu.webp",
+  "by": "Js11323",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:A_bowl_of_Tiramisu_with_mints.jpg"
+ },
+ "pavlova": {
+  "file": "./photos/pavlova.webp",
+  "by": "Kimberly Vardeman",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Mixed_Berry_Pavlova.jpg"
+ },
+ "custard-trifle": {
+  "file": "./photos/custard-trifle.webp",
+  "by": "Ben",
+  "licence": "Public domain",
+  "licenceUrl": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Trifle.jpg"
+ },
+ "blueberry-muffins": {
+  "file": "./photos/blueberry-muffins.webp",
+  "by": "SKopp",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Blueberry_muffins,_whole_and_partial.jpg"
+ },
+ "lentil-shepherds-pie": {
+  "file": "./photos/lentil-shepherds-pie.webp",
+  "by": "cyclonebill",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Shepherds_pie_(8564982476).jpg"
+ },
+ "soya-chilli": {
+  "file": "./photos/soya-chilli.webp",
+  "by": "Thriving Vegetarian",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Spicy_Veggie_Chili.jpg"
+ },
+ "gujarati-kadhi": {
+  "file": "./photos/gujarati-kadhi.webp",
+  "by": "Miansari66",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Gujarati_Kadhi.jpg"
+ },
+ "rotli": {
+  "file": "./photos/rotli.webp",
+  "by": "Zeel Patel",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Roti_-_Perfect_Gujarati_Fulka_Roti.JPG"
+ },
+ "chaas": {
+  "file": "./photos/chaas.webp",
+  "by": "Nithyasrm",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Neer_moru_spiced_buttermilk.jpg"
+ },
+ "garam-masala": {
+  "file": "./photos/garam-masala.webp",
+  "by": "Badagnani",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Garammasalaphoto.jpg"
+ },
+ "cucumber-raita": {
+  "file": "./photos/cucumber-raita.webp",
+  "by": "Miansari66",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Kheere_Ka_Raita_(cropped).JPG"
+ },
+ "pico-de-gallo": {
+  "file": "./photos/pico-de-gallo.webp",
+  "by": "Lord Laitinen",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Pico_de_Gallo_Homemade_2014.JPG"
+ },
+ "refried-beans": {
+  "file": "./photos/refried-beans.webp",
+  "by": "Vegan Feast Catering",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Refried_Black_Beans_(4646266085).jpg"
+ },
+ "mealie-bean-salad": {
+  "file": "./photos/mealie-bean-salad.webp",
+  "by": "Daderot",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bean_and_corn_salad,_with_peppers_etc._-_San_Francisco.jpg"
+ },
+ "caprese-salad": {
+  "file": "./photos/caprese-salad.webp",
+  "by": "daryl_mitchell",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Caprese_Salad_(15462743791).jpg"
+ },
+ "greek-salad": {
+  "file": "./photos/greek-salad.webp",
+  "by": "John Perry",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Greek%22_salad_(27365445884).jpg"
+ },
+ "fattoush": {
+  "file": "./photos/fattoush.webp",
+  "by": "Miansari66",
+  "licence": "CC0 1.0",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Fattoush_1.JPG"
+ },
+ "three-bean-salad": {
+  "file": "./photos/three-bean-salad.webp",
+  "by": "FitTasteTic",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Healthy_Bean_Salad.jpg"
+ },
+ "onion-gravy": {
+  "file": "./photos/onion-gravy.webp",
+  "by": "Ben30",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Roasted_onion_gravy.jpg"
  }
 }
